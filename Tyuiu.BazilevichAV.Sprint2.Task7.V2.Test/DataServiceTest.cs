@@ -9,8 +9,8 @@ namespace Tyuiu.BazilevichAV.Sprint2.Task7.V2.Test
         {
             DataService ds = new DataService();
             
-            int x = 0;
-            int y = -1;
+            double x = 0;
+            double y = -1;
 
             bool res = ds.CheckDotInShadedArea(x,y);
             bool wait = true;
