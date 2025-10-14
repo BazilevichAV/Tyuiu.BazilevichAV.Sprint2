@@ -32,11 +32,11 @@ Console.WriteLine("***********************************************************")
 
 if (res)
 {
-    Console.WriteLine("Введено неверное значение!");
+    Console.WriteLine("Точка находится в заштрихованной области");
 }
 else
 {
-    Console.WriteLine("Следующий день: " + res);
+    Console.WriteLine("Точка НЕ находится в заштрихованной области");
 }
 
 Console.ReadKey();
