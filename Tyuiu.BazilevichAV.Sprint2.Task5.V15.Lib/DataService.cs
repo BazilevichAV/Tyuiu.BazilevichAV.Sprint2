@@ -5,8 +5,9 @@ namespace Tyuiu.BazilevichAV.Sprint2.Task5.V15.Lib
     {
         public string FindDayName(int k)
         {
+            int numDay = (k - 1) % 7 + 1;
             string res;
-            switch (k)
+            switch (numDay)
             {
                 case 1:
                     res = "Понедельник";
@@ -30,7 +31,7 @@ namespace Tyuiu.BazilevichAV.Sprint2.Task5.V15.Lib
                     res = "Воскресенье";
                     break;
                 default:
-                    throw new ArgumentException($"День должен быть от 1 до 7. Значение {k}");
+                    throw new ArgumentException($"День должен быть от 1 до 365. Значение {numDay}");
             }
             return res;
         }

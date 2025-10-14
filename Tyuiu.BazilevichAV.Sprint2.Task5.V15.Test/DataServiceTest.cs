@@ -16,14 +16,20 @@ namespace Tyuiu.BazilevichAV.Sprint2.Task5.V15.Test
             Assert.AreEqual("Суббота", ds.FindDayName(6));
             Assert.AreEqual("Воскресенье", ds.FindDayName(7));
 
+            Assert.AreEqual("Понедельник", ds.FindDayName(8));
+            Assert.AreEqual("Воскресенье", ds.FindDayName(14));
+            Assert.AreEqual("Понедельник", ds.FindDayName(15));
+            Assert.AreEqual("Понедельник", ds.FindDayName(365));
+
             Assert.ThrowsException<ArgumentException>(() =>
             {
-                ds.FindDayName(-1);
+                ds.FindDayName(0);
             });
             Assert.ThrowsException<ArgumentException>(() =>
             {
-                ds.FindDayName(8);
+                ds.FindDayName(366);
             });
         }
     }
 }
+        

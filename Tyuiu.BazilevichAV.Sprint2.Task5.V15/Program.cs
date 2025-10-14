@@ -20,12 +20,12 @@ Console.WriteLine("***********************************************************")
 Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                        *");
 Console.WriteLine("***********************************************************");
 
-Console.WriteLine("Введите номер дня недели: ");
+Console.WriteLine("Введите номер дня: ");
 int numDay = Convert.ToInt32(Console.ReadLine());
 
 string res;
 
-if ((numDay < 1) || (numDay > 7))
+if ((numDay < 1) || (numDay > 365))
 {
     res = "Введено неверное значение!";
 }
